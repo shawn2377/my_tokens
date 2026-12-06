@@ -1,0 +1,16 @@
+.DS_Store
+.gitignore
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
+.replit
+replit.nix
+
+# The Obsidian vault is private and never committed.
+# Only publish/ (made by `npm run stage`) goes to GitHub.
+content/
+.claude/
